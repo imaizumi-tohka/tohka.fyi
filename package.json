@@ -1,6 +1,7 @@
 {
-  "name": "multiterm-astro",
-  "description": "A terminal-inspired coding blog built with Astro.",
+  "name": "tohka-fyi",
+  "description": "今泉冬花の個人ブログ",
+  "author": "今泉冬花",
   "type": "module",
   "version": "1.0.0",
   "scripts": {
